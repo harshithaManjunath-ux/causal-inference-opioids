@@ -18,7 +18,9 @@ The deliverable was a **10-slide deck and a 15-minute narrated video** that expl
 
 ## ▶️ Watch the presentation
 
-[![Watch the presentation](figures/video-thumbnail.png)](video/Pathways_into_Opioid_Dependence_Presentation.mp4)
+[![Watch the presentation](figures/video-thumbnail.png)]
+https://github.com/user-attachments/assets/9790d3f4-3e4b-456e-9f67-3bfdd58fa215
+(video/Pathways_into_Opioid_Dependence_Presentation.mp4)
 
 *A 15-minute walk-through of the causal question, the 2SLS design, the four identifying assumptions, the Stata implementation, and the key limitation. Click to open the video, or [download it here](video/Pathways_into_Opioid_Dependence_Presentation.mp4).*
 
