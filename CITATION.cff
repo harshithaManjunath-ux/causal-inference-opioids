@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you reference this educational project, please cite it as below. To cite the underlying research, cite Eichmeyer & Zhang (2022) — see references."
+title: "Instrumental Variables in Practice: An Applied Econometrics Presentation of Eichmeyer & Zhang (2022)"
+abstract: >-
+  A graduate applied-microeconometrics project explaining the instrumental-
+  variable (2SLS) identification strategy of Eichmeyer & Zhang (2022) on the
+  causal effect of emergency-department opioid prescriptions on long-term
+  dependence. Includes a slide deck, a narrated presentation video, an annotated
+  Stata do-file reconstructing the leniency-instrument 2SLS workflow, and written
+  notes on the real-world-evidence data, identification assumptions, findings,
+  and the exclusion-restriction limitation.
+type: dataset
+authors:
+  - family-names: Manjunath
+    given-names: Harshitha
+keywords:
+  - instrumental variables
+  - two-stage least squares
+  - causal inference
+  - applied microeconometrics
+  - real-world evidence
+  - health economics
+  - opioid dependence
+  - Stata
+  - LATE
+license: CC-BY-4.0
+date-released: 2025-01-01
+references:
+  - type: article
+    title: "Pathways into Opioid Dependence: Evidence from Practice Variation in Emergency Departments"
+    authors:
+      - family-names: Eichmeyer
+        given-names: Sarah
+      - family-names: Zhang
+        given-names: Jonathan
+    journal: "American Economic Journal: Applied Economics"
+    volume: 14
+    issue: 4
+    start: 271
+    end: 300
+    year: 2022
+    doi: 10.1257/app.20210048
